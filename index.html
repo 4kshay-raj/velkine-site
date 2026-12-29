@@ -9,6 +9,12 @@
   <meta property="og:title" content="Velkine: big ideas, set in motion" />
   <meta property="og:description" content="Short motion films that explain science, history and software in under a minute." />
   <meta property="og:type" content="website" />
+  <!-- link apps need the full address of the picture -->
+  <meta property="og:url" content="https://4kshay-raj.github.io/velkine-site/" />
+  <meta property="og:image" content="https://4kshay-raj.github.io/velkine-site/link-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Big ideas, set in motion: a laptop playing Velkine's films" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:creator" content="@Akshaybr2c" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -16,8 +22,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WindSong:wght@500&display=swap" />
-  <script type="module" crossorigin src="./assets/index-QcdGr71d.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CD79F8Ae.css">
+  <script type="module" crossorigin src="./assets/index-COmCZB-T.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DhJOdl0n.css">
 </head>
 <body>
   <!-- Preloader -->
@@ -89,6 +95,8 @@
     <!-- Films: cards are built from src/data/pieces.json -->
     <section class="work" id="work">
       <div class="work__stage">
+        <div class="topics" role="group" aria-label="Choose a subject"></div>
+        <p class="sr-only work__said" aria-live="polite"></p>
         <div class="work__now">
           <h2 class="work__title" aria-live="off"></h2>
           <p class="work__kind"></p>
@@ -128,6 +136,15 @@
         </ul>
       </div>
       <div class="peek" aria-hidden="true"><video muted loop playsinline preload="none"></video><img alt="" /></div>
+    </section>
+
+    <!-- Questions: text is in src/data/faq.json -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="faq__screen"><h2 class="faq__title">Ask me anything</h2></div>
+        <p class="sr-only faq__said" aria-live="polite"></p>
+        <ul class="faq__keys"></ul>
+      </div>
     </section>
 
     <!-- Contact: what you type appears on the laptop -->
